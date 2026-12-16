@@ -1,1 +1,2 @@
---platform=linux/amd64 docker pull sonatype/nexus3:3.96.0-alpine
+--platform=linux/amd64 docker pull willfarrell/autoheal:latest
+--platform=linux/arm64 docker pull willfarrell/autoheal:latest
