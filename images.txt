@@ -1,1 +1,1 @@
---platform=linux/amd64 willfarrell/autoheal:latest
+--platform=linux/arm64 willfarrell/autoheal:latest
