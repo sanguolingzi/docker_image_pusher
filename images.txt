@@ -1,2 +1,2 @@
---platform=linux/arm64 redis:8.10.5
---platform=linux/amd64 redis:8.10.5
+--platform=linux/arm64 zookeeper:3.9.7
+--platform=linux/amd64 zookeeper:3.9.7
